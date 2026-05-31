@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tetris</title>
+<link rel="stylesheet" href="/css/styles.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+  
+<div class="game-container">
+  <div class="side-panel left">
+    <div class="panel-card">
+      <h3 class="panel-label">Score</h3>
+      <p class="panel-value" id="score">0</p>
+    </div>
+    <div class="panel-card">
+      <h3 class="panel-label">Level</h3>
+      <p class="panel-value" id="level">1</p>
+    </div>
+    <div class="panel-card">
+      <h3 class="panel-label">Lines</h3>
+      <p class="panel-value" id="lines">0</p>
+    </div>
+  </div>
+
+  <div class="game-board-wrapper">
+    <canvas id="board" width="300" height="600"></canvas>
+    <div class="overlay hidden" id="overlay">
+      <h2 id="overlay-title">Game Over</h2>
+      <p id="overlay-msg">Press Space to restart</p>
+    </div>
+  </div>
+
+  <div class="side-panel right">
+    <div class="panel-card">
+      <h3 class="panel-label">Next</h3>
+      <canvas id="next" width="120" height="120"></canvas>
+    </div>
+    <div class="panel-card controls-info">
+      <h3 class="panel-label">Controls</h3>
+      <ul class="controls-list">
+        <li><kbd>←</kbd> <kbd>→</kbd> Move</li>
+        <li><kbd>↑</kbd> Rotate</li>
+        <li><kbd>↓</kbd> Soft drop</li>
+        <li><kbd>Space</kbd> Hard drop</li>
+        <li><kbd>P</kbd> Pause</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
